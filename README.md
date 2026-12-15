@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:6D28D9&height=190&section=header&text=Bharati%20Mudigoudra&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=L2/L3%20Production%20Support%20Engineer&descAlignY=54&descSize=17" width="100%" alt="Bharati Mudigoudra" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:6D28D9&height=190&section=header&text=Bharati%20Mudigoudra&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Application%20Support%20Engineer%20%7C%20L2/L3%20Production%20Support%20Engineer&descAlignY=54&descSize=14" width="100%" alt="Bharati Mudigoudra" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=L2%2FL3+Production+Support+Engineer;Application+%26+Product+Support+%C2%B7+3.6+years;SQL+%C2%B7+Unix%2FLinux+%C2%B7+REST+APIs+%C2%B7+Python;ITIL+Incident%2C+Problem+%26+Change+Management" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=A78BFA&center=true&vCenter=true&width=880&lines=Application+Support+Engineer+%7C+L2%2FL3+Production+Support+Engineer;Application+%26+Product+Support+%C2%B7+3.6+years;SQL+%C2%B7+Unix%2FLinux+%C2%B7+REST+APIs+%C2%B7+Python;ITIL+Incident%2C+Problem+%26+Change+Management" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -25,7 +25,7 @@
 
 ## 👋 About Me
 
-I'm an **L2/L3 Production Support Engineer** with **3.6 years** of experience keeping business-critical applications running for global clients across the UK, USA and Pacific regions.
+I'm an **Application Support Engineer | L2/L3 Production Support Engineer** with **3.6 years** of experience keeping business-critical applications running for global clients across the UK, USA and Pacific regions.
 
 I troubleshoot production incidents end to end — logs, SQL, Unix and REST APIs, monitoring dashboards, P1/P2 bridges — and write the RCA afterwards. My day-to-day runs on the **ITIL framework**: incident, problem and change management, SLA commitments, escalation, and knowledge base articles that stop the same ticket coming back.
 
