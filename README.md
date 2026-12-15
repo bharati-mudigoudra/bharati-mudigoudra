@@ -135,7 +135,6 @@ I troubleshoot production incidents end to end — logs, SQL, Unix and REST APIs
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=bharati-mudigoudra&show_icons=true&hide_border=true&bg_color=0d1117&title_color=818CF8&icon_color=A78BFA&text_color=c9d1d9&include_all_commits=true&count_private=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharati-mudigoudra&layout=compact&hide_border=true&bg_color=0d1117&title_color=818CF8&text_color=c9d1d9&langs_count=8" alt="Top languages" />
 
 <br/>
